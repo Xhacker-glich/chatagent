@@ -227,13 +227,10 @@ Never commit your API keys or other sensitive credentials to GitHub.
 
 ## 👨‍💻 Author
 
-**Saroj Kumar**
+**Ashish kumar**
 
-B.Tech – Computer Science & Engineering (AI & ML)
+B.Tech – Computer Science & Engineering 
 
-- GitHub: [@silintsarojkumar](https://github.com/silintsarojkumar)
-- LinkedIn: [Saroj Kumar](https://www.linkedin.com/in/sarojkumariitm/)
-- Portfolio: [sarojkumar.vercel.app](https://sarojkumar.vercel.app/)
 
 ---
 
